@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Labb 2 - Grupp 24</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Uppgift 3: Länkar in den externa script-filen med defer så att HTML laddas först -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <h1>Labb 2 - Grupp 24</h1>
+
+    <section class="card">
+      <p class="form-row">
+        <label for="color">Färg</label>
+        <input type="text" name="color" id="color" class="textfield">
+      </p>
+
+      <p class="form-row">
+        <label for="content">Innehåll</label>
+        <input type="text" name="content" id="content" class="textfield">
+      </p>
+
+      <p class="form-row">
+        <label for="divStyle">Stil på box</label>
+        <input type="checkbox" name="divStyle" id="divStyle" class="checkbox">
+      </p>
+
+      <p class="button-row">
+        <button id="removeBtn" type="button">Ta bort</button>
+      </p>
+
+      <!-- Uppgift 2: Tomt div-element som ändras och tas bort via JavaScript -->
+      <div id="outputBox"></div>
+    </section>
+  </main>
+</body>
+</html>

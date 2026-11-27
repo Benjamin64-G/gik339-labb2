@@ -1,0 +1,81 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #243043;
+  color: #222;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 3rem;
+}
+
+.container {
+  width: 100%;
+  max-width: 600px;
+  padding: 0 1rem;
+}
+
+h1 {
+  color: #ffffff;
+  text-align: center;
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+}
+
+.card {
+  background-color: #e9ecf0;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  align-items: center;
+  margin: 0 0 0.75rem 0;
+}
+
+.textfield {
+  padding: 0.4rem 0.5rem;
+  border: 1px solid #888;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.checkbox {
+  justify-self: start;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.button-row {
+  margin: 1rem 0;
+}
+
+#removeBtn {
+  padding: 0.45rem 1.2rem;
+  font-size: 0.95rem;
+  border: 1px solid #666;
+  border-radius: 4px;
+  background-color: #f4f4f4;
+  cursor: pointer;
+}
+
+#removeBtn:hover {
+  background-color: #e0e0e0;
+}
+
+#outputBox {
+  min-height: 45px;
+  padding: 0.75rem;
+  border: 1px solid #777;
+  border-radius: 2px;
+  background-color: transparent;
+}
